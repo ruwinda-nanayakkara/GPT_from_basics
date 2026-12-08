@@ -1,6 +1,8 @@
 /checkpoints/
 /data/
 /lessons/
+/scripts/data/
+/scripts/checkpoints/
 __pycache__/
 *.pyc
 *.pyo
